@@ -86,4 +86,4 @@ The site must be served from the root of a domain, not from a subfolder.
 
 ## Credits
 
-The original design, code and AI-generated photography come from a Casa Nopal website template by [UiChemy](https://uichemy.com). This version moves the restaurant to Hyderabad, with updated copy, address, map, structured data and time zone handling.
+The AI-generated photography come from a template by [UiChemy](https://uichemy.com).
