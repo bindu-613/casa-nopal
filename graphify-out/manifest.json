@@ -1,0 +1,194 @@
+{
+  "assets/css/site.css": {
+    "mtime": 1798008538.6383436,
+    "seen": 1798009525.8423665,
+    "ast_hash": "bd965efb811b4b60b64ac80df27b883b",
+    "semantic_hash": "bd965efb811b4b60b64ac80df27b883b"
+  },
+  "assets/fonts/fonts.css": {
+    "mtime": 1798008538.6055458,
+    "seen": 1798009525.8423665,
+    "ast_hash": "b155f8b6d0f7a6079a2b86d1e0289313",
+    "semantic_hash": "b155f8b6d0f7a6079a2b86d1e0289313"
+  },
+  "assets/js/booking.js": {
+    "mtime": 1798008538.6781259,
+    "seen": 1798009525.8423665,
+    "ast_hash": "4311eaa324baa377b2cb8951f2a9e07a",
+    "semantic_hash": "4311eaa324baa377b2cb8951f2a9e07a"
+  },
+  "assets/js/lenis.min.js": {
+    "mtime": 1798008538.6594565,
+    "seen": 1798009525.8423665,
+    "ast_hash": "418e906ab86faf973c04138bc8c7c130",
+    "semantic_hash": "418e906ab86faf973c04138bc8c7c130"
+  },
+  "assets/js/site.js": {
+    "mtime": 1798009424.8366146,
+    "seen": 1798009525.8423665,
+    "ast_hash": "86c84f26ce62a94946d33291e82063d2",
+    "semantic_hash": "86c84f26ce62a94946d33291e82063d2"
+  },
+  "404.html": {
+    "mtime": 1798008538.454222,
+    "seen": 1798009525.8423665,
+    "ast_hash": "cbc255e6a61ec74d554f5253b1f6ca54",
+    "semantic_hash": "cbc255e6a61ec74d554f5253b1f6ca54"
+  },
+  "README.txt": {
+    "mtime": 1798008538.5414162,
+    "seen": 1798009525.8423665,
+    "ast_hash": "e2c0c42d5a550c5c8df37b8fe7ed42c9",
+    "semantic_hash": "e2c0c42d5a550c5c8df37b8fe7ed42c9"
+  },
+  "blog/beginners-guide-to-mezcal/index.html": {
+    "mtime": 1798008538.7686224,
+    "seen": 1798009525.8423665,
+    "ast_hash": "43bd12cfbf16bc68a66a22cb4ac09bcf",
+    "semantic_hash": "43bd12cfbf16bc68a66a22cb4ac09bcf"
+  },
+  "blog/dia-de-muertos-ofrenda/index.html": {
+    "mtime": 1798008538.8219993,
+    "seen": 1798009525.8423665,
+    "ast_hash": "ea2ae72dd74ca470b1efb6e9903fab94",
+    "semantic_hash": "ea2ae72dd74ca470b1efb6e9903fab94"
+  },
+  "blog/holiday-private-dining/index.html": {
+    "mtime": 1798008538.8001454,
+    "seen": 1798009525.8423665,
+    "ast_hash": "0d90c378753986ab813d0572531eb89c",
+    "semantic_hash": "0d90c378753986ab813d0572531eb89c"
+  },
+  "blog/index.html": {
+    "mtime": 1798008538.746531,
+    "seen": 1798009525.8423665,
+    "ast_hash": "9d1d7b270210e5ac260b1e61d9bcddc3",
+    "semantic_hash": "9d1d7b270210e5ac260b1e61d9bcddc3"
+  },
+  "blog/why-we-make-our-own-masa/index.html": {
+    "mtime": 1798008538.848436,
+    "seen": 1798009525.8423665,
+    "ast_hash": "fd8617ed01bdfc334efe1a443ba913f9",
+    "semantic_hash": "fd8617ed01bdfc334efe1a443ba913f9"
+  },
+  "robots.txt": {
+    "mtime": 1798008538.5615332,
+    "seen": 1798009525.8423665,
+    "ast_hash": "745727d181f5b10cb34282236d15e880",
+    "semantic_hash": "745727d181f5b10cb34282236d15e880"
+  },
+  "about/index.html": {
+    "mtime": 1798009424.5101113,
+    "seen": 1798010035.3457413,
+    "ast_hash": "2ba6df5f3e26ab82824d9206d8d198d3",
+    "semantic_hash": "2ba6df5f3e26ab82824d9206d8d198d3"
+  },
+  "catering/index.html": {
+    "mtime": 1798009424.5638547,
+    "seen": 1798010035.349792,
+    "ast_hash": "79d69e1fa2905086419808c160edf90a",
+    "semantic_hash": "79d69e1fa2905086419808c160edf90a"
+  },
+  "index.html": {
+    "mtime": 1798009424.4963531,
+    "seen": 1798010035.349792,
+    "ast_hash": "463daece06d6fbe26877a7a8bc858393",
+    "semantic_hash": "463daece06d6fbe26877a7a8bc858393"
+  },
+  "menu/aguachile-verde/index.html": {
+    "mtime": 1798009424.5977538,
+    "seen": 1798010035.349792,
+    "ast_hash": "4e9ab2b5778ca8bc755f964151000768",
+    "semantic_hash": "4e9ab2b5778ca8bc755f964151000768"
+  },
+  "menu/carne-asada/index.html": {
+    "mtime": 1798009424.6103892,
+    "seen": 1798010035.349792,
+    "ast_hash": "3ce2b91e431bc8f8f865f0ad7181c0d8",
+    "semantic_hash": "3ce2b91e431bc8f8f865f0ad7181c0d8"
+  },
+  "menu/churros-con-chocolate/index.html": {
+    "mtime": 1798009424.6227183,
+    "seen": 1798010035.349792,
+    "ast_hash": "46900af44446a5fa0a6b688a65f3dad9",
+    "semantic_hash": "46900af44446a5fa0a6b688a65f3dad9"
+  },
+  "menu/elote-asado/index.html": {
+    "mtime": 1798009424.6360326,
+    "seen": 1798010035.349792,
+    "ast_hash": "fd1b97bcc707c32ab5f50a57cf152a00",
+    "semantic_hash": "fd1b97bcc707c32ab5f50a57cf152a00"
+  },
+  "menu/flan-de-cajeta/index.html": {
+    "mtime": 1798009424.6503594,
+    "seen": 1798010035.349792,
+    "ast_hash": "00512aba3d420a24d1b2fbf212db29e9",
+    "semantic_hash": "00512aba3d420a24d1b2fbf212db29e9"
+  },
+  "menu/guacamole-de-molcajete/index.html": {
+    "mtime": 1798009424.6655772,
+    "seen": 1798010035.349792,
+    "ast_hash": "40c4cd02049b0d6a3f1d2887b716d705",
+    "semantic_hash": "40c4cd02049b0d6a3f1d2887b716d705"
+  },
+  "menu/index.html": {
+    "mtime": 1798009424.582108,
+    "seen": 1798010035.349792,
+    "ast_hash": "da9b3a9da2778a1cfa323a899476ecd8",
+    "semantic_hash": "da9b3a9da2778a1cfa323a899476ecd8"
+  },
+  "menu/margarita-de-la-casa/index.html": {
+    "mtime": 1798009424.6809194,
+    "seen": 1798010035.349792,
+    "ast_hash": "742305d57fff9baa3db1ae8cf0835014",
+    "semantic_hash": "742305d57fff9baa3db1ae8cf0835014"
+  },
+  "menu/mezcal-flight/index.html": {
+    "mtime": 1798009424.695808,
+    "seen": 1798010035.349792,
+    "ast_hash": "d09b60fcd29b713c7f38a730e8f150cd",
+    "semantic_hash": "d09b60fcd29b713c7f38a730e8f150cd"
+  },
+  "menu/mole-negro/index.html": {
+    "mtime": 1798009424.7101834,
+    "seen": 1798010035.349792,
+    "ast_hash": "23ebee1cbc9588b5a551345489bb43b6",
+    "semantic_hash": "23ebee1cbc9588b5a551345489bb43b6"
+  },
+  "menu/pescado-zarandeado/index.html": {
+    "mtime": 1798009424.7309294,
+    "seen": 1798010035.349792,
+    "ast_hash": "b128c476a62e90dc512e745b7ebf46fb",
+    "semantic_hash": "b128c476a62e90dc512e745b7ebf46fb"
+  },
+  "menu/queso-fundido/index.html": {
+    "mtime": 1798009424.7622428,
+    "seen": 1798010035.349792,
+    "ast_hash": "f3be7e8ac4f880d81d3d57bf7acfc303",
+    "semantic_hash": "f3be7e8ac4f880d81d3d57bf7acfc303"
+  },
+  "menu/tacos-al-pastor/index.html": {
+    "mtime": 1798009424.7836163,
+    "seen": 1798010035.349792,
+    "ast_hash": "f149c1693ac18f591912912e148b37ae",
+    "semantic_hash": "f149c1693ac18f591912912e148b37ae"
+  },
+  "menu/tacos-baja/index.html": {
+    "mtime": 1798009424.8040261,
+    "seen": 1798010035.349792,
+    "ast_hash": "a02d54b5bd34ad889fdb446c1ff35b3b",
+    "semantic_hash": "a02d54b5bd34ad889fdb446c1ff35b3b"
+  },
+  "menu/tacos-de-carnitas/index.html": {
+    "mtime": 1798009424.8192112,
+    "seen": 1798010035.349792,
+    "ast_hash": "f670e3638994ff5c59ac5514e00244ec",
+    "semantic_hash": "f670e3638994ff5c59ac5514e00244ec"
+  },
+  "reservations/index.html": {
+    "mtime": 1798009424.8305237,
+    "seen": 1798010035.349792,
+    "ast_hash": "6994a73c3170ffb22587e3faeda69438",
+    "semantic_hash": "6994a73c3170ffb22587e3faeda69438"
+  }
+}
