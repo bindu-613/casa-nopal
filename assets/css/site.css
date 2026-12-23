@@ -665,3 +665,5 @@ input:focus,select:focus,textarea:focus{outline:none;border-color:var(--red)}
 @media (min-width:561px) and (max-width:900px){.pgrid{grid-template-columns:repeat(2,1fr)}}
 @media (max-width:640px){.pb-l{display:none}.pb-s{display:inline}.pill-book{padding:0 14px;font-size:.66rem}.phead-stamp{margin-left:0}}
 
+/* Portfolio demo notice */
+.foot-demo{margin:0;padding:0 24px 26px;text-align:center;font-size:.875rem;line-height:1.5}

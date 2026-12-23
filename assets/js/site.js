@@ -204,7 +204,7 @@
   d.addEventListener('input', e => { if (e.target.classList?.contains('is-invalid')) { e.target.classList.remove('is-invalid'); e.target.removeAttribute('aria-invalid'); } });
 
   /* Table order (QR) */
-  $$('[data-add-order]').forEach(b => b.addEventListener('click', () => { const o = store.get('cn-table-order') || []; o.push({ name: b.dataset.name, price: +b.dataset.price }); store.set('cn-table-order', o); const m = b.nextElementSibling; m.textContent = `Added. ${o.length} item${o.length > 1 ? 's' : ''} on your table's order, ₹${o.reduce((s, x) => s + x.price, 0).toLocaleString('en-IN')}.`; m.className = 'form-msg ok'; }));
+  $$('[data-add-order]').forEach(b => b.addEventListener('click', () => { const o = store.get('cn-table-order') || []; o.push({ name: b.dataset.name, price: +b.dataset.price }); store.set('cn-table-order', o); const m = b.nextElementSibling; m.textContent = `Added. ${o.length} item${o.length > 1 ? 's' : ''} on your table's order, $${o.reduce((s, x) => s + x.price, 0)}.`; m.className = 'form-msg ok'; }));
 
   /* Copy, map */
   $$('[data-copy]').forEach(b => b.addEventListener('click', async () => { try { await navigator.clipboard.writeText(b.dataset.copy); b.textContent = 'Link copied'; } catch { b.textContent = b.dataset.copy; } }));
