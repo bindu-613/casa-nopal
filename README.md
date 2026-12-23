@@ -2,6 +2,10 @@
 
 A multi-page website for a fictional Mexican restaurant and mezcalería in Jubilee Hills, Hyderabad. It is built with plain HTML, CSS and JavaScript, with no framework and no build step.
 
+**Live demo:** <https://casa-nopal.onrender.com>
+
+![Casa Nopal home page](docs/home.png)
+
 > **Portfolio demo.** Casa Nopal is not a real restaurant. Bookings, orders and enquiries are saved only in the visitor's browser and are never sent anywhere.
 
 ## Features
@@ -55,6 +59,7 @@ casa-nopal/
 │   ├── js/lenis.min.js   Smooth scrolling
 │   ├── fonts/fonts.css   Font definitions
 │   └── *.webp, *.woff2   Images and font files
+├── docs/                 README screenshot
 ├── robots.txt
 └── sitemap.xml
 ```
@@ -75,7 +80,8 @@ The site must be served from the root of a domain, not from a subfolder.
 
 - There is no backend, so no booking, order, email or payment is real.
 - The booking times shown as full are simulated.
-- The phone number, email addresses and `casanopal.in` domain are placeholders.
+- The phone number and email addresses are placeholders.
+- Every page is marked `noindex`, so search engines are asked not to list the demo.
 - The interactive map and outbound links need an internet connection.
 
 ## Credits

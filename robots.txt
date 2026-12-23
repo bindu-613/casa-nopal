@@ -1,5 +1,3 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://casanopal.in/sitemap.xml
-
